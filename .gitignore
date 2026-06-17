@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 생성/다운로드 산출물
+*.gpx
+*.mtb
+*.json
+!**/sample/*.json
+
+# OS
+.DS_Store
+Thumbs.db
